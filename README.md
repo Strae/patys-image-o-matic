@@ -77,6 +77,10 @@ Copy `dist-sd-watch/www` to the root of the card as `/www`. Open the Studio app 
 
 Open an issue or pull request. For display or playback issues, include the board, resolution, browser or Arduino core version, and steps to reproduce. Before submitting a change, run the TypeScript checks and build both supported profiles. For firmware changes, compile for both boards.
 
+## Use of AI
+
+AI models and coding agents helped build and test this project, with every change reviewed by the maintainer. See [AI.md](AI.md).
+
 ## License
 
 Project source, documentation, and the sample generator are MIT-licensed by [Strae](https://github.com/Strae). See [LICENSE](LICENSE). Libraries and fonts retain their upstream terms. [CREDITS.md](CREDITS.md) records the dependency licenses and the requirements for distributing compiled firmware.
