@@ -1,0 +1,24 @@
+# SPDX-FileCopyrightText: 2026 Strae (https://github.com/Strae)
+# SPDX-License-Identifier: MIT
+
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# User-owned photo collections, generated previews, and SD card packages
+/resources/
+/.display-cache/
+/dist-sd/
+/dist-sd-watch/
+
+# Editors and local tool state
+.vscode/
+.idea/
+*.swp
+.claude/
+*.tsbuildinfo

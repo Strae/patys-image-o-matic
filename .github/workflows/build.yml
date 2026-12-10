@@ -1,0 +1,27 @@
+# SPDX-FileCopyrightText: 2026 Strae (https://github.com/Strae)
+# SPDX-License-Identifier: MIT
+
+# Type-checks the Studio and builds every display profile on each push and pull request.
+name: build
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  studio:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        target: [c6, 32e, watch]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run build
+        env:
+          DISPLAY_TARGET: ${{ matrix.target }}

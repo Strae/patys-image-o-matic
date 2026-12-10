@@ -1,0 +1,11 @@
+{
+  "name": "Paty's Image-o-Matic",
+  "description": "Create animated GIFs with color filters, effects, and scrolling banners at your display’s native resolution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [],
+  "author": {
+    "name": "Strae",
+    "url": "https://github.com/Strae"
+  },
+  "license": "MIT"
+}

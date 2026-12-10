@@ -1,0 +1,6 @@
+version = 1
+
+[[annotations]]
+path = [".nvmrc", "config/displays.json", "metadata.json", "package.json", "package-lock.json", "REUSE.toml"]
+SPDX-FileCopyrightText = "2026 Strae (https://github.com/Strae)"
+SPDX-License-Identifier = "MIT"

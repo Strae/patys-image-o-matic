@@ -1,0 +1,71 @@
+/*
+SPDX-FileCopyrightText: 2026 Strae (https://github.com/Strae)
+SPDX-License-Identifier: MIT
+*/
+
+@import "tailwindcss";
+
+@theme {
+  --font-sans: Cantarell, ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Fira Mono", ui-monospace, monospace;
+}
+
+@font-face {
+  font-family: Cantarell;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("@fontsource/cantarell/files/cantarell-latin-400-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: Cantarell;
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("@fontsource/cantarell/files/cantarell-latin-700-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Fira Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("@fontsource/fira-mono/files/fira-mono-latin-400-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Fira Mono";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("@fontsource/fira-mono/files/fira-mono-latin-700-normal.woff2") format("woff2");
+}
+
+/* Match the Studio palette in Nice Web Components' shadow roots. */
+pim-app {
+  --nlc-font-family: var(--font-sans);
+  --nlc-font-family-mono: var(--font-mono);
+  --nlc-color-text: var(--color-slate-100);
+  --nlc-color-text-muted: var(--color-slate-400);
+  --nlc-color-surface: var(--color-slate-800);
+  --nlc-color-popover: var(--color-slate-950);
+  --nlc-color-border: var(--color-slate-700);
+  --nlc-color-input: var(--color-slate-700);
+  --nlc-input-bg: var(--color-slate-950);
+  --nlc-color-primary: var(--color-amber-500);
+  --nlc-color-on-primary: var(--color-slate-950);
+  --nlc-color-focus-ring: var(--color-amber-400);
+  --nlc-slider-track: var(--color-slate-700);
+}
+
+nlc-button::part(label) {
+  gap: 0.375rem;
+}
+
+.pim-generate::part(button) {
+  height: auto;
+  min-height: 2.5rem;
+  padding-block: 0.5rem;
+  white-space: normal;
+}

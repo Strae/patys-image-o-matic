@@ -1,0 +1,7 @@
+# SPDX-FileCopyrightText: 2026 Strae (https://github.com/Strae)
+# SPDX-License-Identifier: MIT
+
+# Local Wi-Fi credentials and build outputs
+secrets*.h
+!secrets.example.h
+.pio/
